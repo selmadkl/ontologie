@@ -1,0 +1,2126 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/"
+     xml:base="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/"
+     xmlns:wd="&lt;http://www.wikidata.org/entity/&gt;"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:wdt="&lt;http://www.wikidata.org/prop/direct/&gt;"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:e-commerce="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#"
+     xmlns:untitled-ontology-6="http://www.semanticweb.org/micronet/ontologies/2025/11/untitled-ontology-6#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#AppartientA -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#AppartientA">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Assortie"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Catégorie"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Assortie -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Assortie">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Catégorie"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Concerne -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Concerne">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstConcernéPar"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Avis"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Contient -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Contient">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstDans"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Ecrit -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Ecrit">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstEcritPar"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Avis"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Effectue -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Effectue">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EsteffectuéPar"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Paiement"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstConcernéPar -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstConcernéPar">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Avis"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstDans -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstDans">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstEcritPar -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstEcritPar">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Avis"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstGénéréePar -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstGénéréePar">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#génère"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Facture"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstGéréePar -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstGéréePar">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Gère"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#ServiceClient"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstPassé -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstPassé">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Passe"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstVenduPar -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstVenduPar">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Vend"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Boutique"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EsteffectuéPar -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EsteffectuéPar">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Paiement"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#FournitPar -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#FournitPar">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#fournit"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fournisseur"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Gère -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Gère">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#ServiceClient"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Livre -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Livre">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#LivréPar"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Livraison"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#LivréPar -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#LivréPar">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Livraison"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Passe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Passe">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stocke -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stocke">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#StockéDans"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Entrepôt"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#StockéDans -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#StockéDans">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Entrepôt"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Vend -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Vend">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Boutique"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#appliqueCouponA -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#appliqueCouponA">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#estAppliquéParCoupon"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Coupon"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#appliqueRemiseA -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#appliqueRemiseA">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#estConcernéParRemise"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Remise"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#associéÀ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#associéÀ">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#estAssociéÀ"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#estAppliquéParCoupon -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#estAppliquéParCoupon">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Coupon"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#estAssociéÀ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#estAssociéÀ">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#estConcernéParRemise -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#estConcernéParRemise">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Remise"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#fournit -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#fournit">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fournisseur"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#génère -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#génère">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Facture"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#adresse -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#adresse">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#adresseBoutique -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#adresseBoutique">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#adresse"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#adresseEntrepot -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#adresseEntrepot">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#adresse"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#capacité -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#capacité">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Entrepôt"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#code -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#code">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Coupon"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#commentaire -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#commentaire">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Avis"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#date -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#date">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#dateCommande -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#dateCommande">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#date"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#dateCoupon -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#dateCoupon">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#date"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Coupon"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#dateFacture -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#dateFacture">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#date"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Facture"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#dateLivraion -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#dateLivraion">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#date"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Livraison"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#datePaiement -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#datePaiement">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#date"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Paiement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#description -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#description">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#email -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#email">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#emailBoutique -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#emailBoutique">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#email"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Boutique"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#emailClient -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#emailClient">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#email"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#emailFournisseur -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#emailFournisseur">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#email"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fournisseur"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#emailServiceClient -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#emailServiceClient">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#email"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#ServiceClient"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#montant -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#montant">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Paiement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nom -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nom">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomBoutique -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomBoutique">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nom"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Boutique"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomCatégorie -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomCatégorie">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nom"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Catégorie"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomClient -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomClient">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nom"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomFournisseur -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomFournisseur">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nom"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fournisseur"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomProduit -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomProduit">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nom"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomServiceClient -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomServiceClient">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nom"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#ServiceClient"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#note -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#note">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Avis"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#numéro -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#numéro">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Facture"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#pourcentage -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#pourcentage">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Remise"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#prix -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#prix">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#quantité -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#quantité">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#spécialité -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#spécialité">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Boutique"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#statut -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#statut">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#téléphone -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#téléphone">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#téléphoneBoutique -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#téléphoneBoutique">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#téléphone"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Boutique"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#téléphoneServiceCl -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#téléphoneServiceCl">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#téléphone"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#ServiceClient"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Avis -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Avis">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Concerne"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstEcritPar"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#commentaire"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">200</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#note"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">5</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q1588324</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Boutique -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Boutique">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Vend"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#adresseBoutique"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#emailBoutique"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomBoutique"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#Name"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#téléphoneBoutique"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#spécialité"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q213441</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Catégorie -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Catégorie">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Assortie"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomCatégorie"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#Name"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q49670595</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Ecrit"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Avis"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Effectue"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Paiement"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Passe"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomClient"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#Name"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#emailClient"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q852835</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Contient"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstGéréePar"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#ServiceClient"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstPassé"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#LivréPar"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Livraison"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#génère"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Facture"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Contient"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">20</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#estAppliquéParCoupon"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">10</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Coupon"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#statut"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#dateCommande"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q566889</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#CommandePrioritaire -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#CommandePrioritaire"/>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#CommandeValide -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#CommandeValide"/>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Coupon -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Coupon">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#appliqueCouponA"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#code"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#dateCoupon"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q11034548</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Entrepôt -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Entrepôt">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stocke"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#adresseEntrepot"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#capacité"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q218739</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Facture -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Facture">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstGénéréePar"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#numéro"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#dateFacture"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q190581</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fournisseur -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fournisseur">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#fournit"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomFournisseur"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#Name"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#emailFournisseur"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q1762621</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Livraison -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Livraison">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Livre"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#dateLivraion"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q2334804</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#LivraisonExpress -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#LivraisonExpress">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Livraison"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#LivraisonStandard -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#LivraisonStandard">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Livraison"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Paiement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Paiement">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EsteffectuéPar"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#datePaiement"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#montant"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q1148747</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#PaiementCarte -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#PaiementCarte">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Paiement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#PaiementMainAMain -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#PaiementMainAMain">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Paiement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#AppartientA"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Catégorie"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstConcernéPar"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Avis"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstDans"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#EstVenduPar"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Boutique"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#FournitPar"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fournisseur"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#estAssociéÀ"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#estConcernéParRemise"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">10</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Remise"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#nomProduit"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#Name"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#prix"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#description"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1000</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q2424752</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#ProduitVendable -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#ProduitVendable"/>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Remise -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Remise">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#appliqueRemiseA"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#pourcentage"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">60</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q291046</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#ServiceClient -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#ServiceClient">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Gère"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#emailServiceClient"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#téléphoneServiceCl"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">20</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q1060653</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#StockéDans"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Entrepôt"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#associéÀ"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#quantité"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:seeAlso>wd:Q815410</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#A01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#A01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Avis"/>
+        <e-commerce:Concerne rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P01"/>
+        <e-commerce:EstEcritPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#C01"/>
+        <e-commerce:commentaire>Très satisfait</e-commerce:commentaire>
+        <e-commerce:note rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</e-commerce:note>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#A02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#A02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Avis"/>
+        <e-commerce:Concerne rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P05"/>
+        <e-commerce:EstEcritPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#C02"/>
+        <e-commerce:commentaire>Bonne qualité</e-commerce:commentaire>
+        <e-commerce:note rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</e-commerce:note>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#B01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#B01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Boutique"/>
+        <e-commerce:Vend rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P01"/>
+        <e-commerce:Vend rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P03"/>
+        <e-commerce:adresseBoutique>Alger Centre</e-commerce:adresseBoutique>
+        <e-commerce:emailBoutique>techstore@mail.com</e-commerce:emailBoutique>
+        <e-commerce:nomBoutique>TechStore</e-commerce:nomBoutique>
+        <e-commerce:spécialité>Électronique</e-commerce:spécialité>
+        <e-commerce:téléphoneBoutique>0555123456</e-commerce:téléphoneBoutique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#B02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#B02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Boutique"/>
+        <e-commerce:Vend rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P02"/>
+        <e-commerce:adresseBoutique>Oran, Centre</e-commerce:adresseBoutique>
+        <e-commerce:emailBoutique>applecorner@mail.com</e-commerce:emailBoutique>
+        <e-commerce:nomBoutique>AppleCorner</e-commerce:nomBoutique>
+        <e-commerce:spécialité>Téléphonie</e-commerce:spécialité>
+        <e-commerce:téléphoneBoutique>0555234567</e-commerce:téléphoneBoutique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#B03 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#B03">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Boutique"/>
+        <e-commerce:Vend rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P04"/>
+        <e-commerce:Vend rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P05"/>
+        <e-commerce:adresseBoutique>Constantine, Centre</e-commerce:adresseBoutique>
+        <e-commerce:emailBoutique>maisonshop@mail.com</e-commerce:emailBoutique>
+        <e-commerce:nomBoutique>MaisonShop</e-commerce:nomBoutique>
+        <e-commerce:spécialité>Maison &amp; Décoration</e-commerce:spécialité>
+        <e-commerce:téléphoneBoutique>0555345678</e-commerce:téléphoneBoutique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#C01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#C01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client"/>
+        <e-commerce:Ecrit rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#A01"/>
+        <e-commerce:Effectue rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Pay01"/>
+        <e-commerce:Passe rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O01"/>
+        <e-commerce:emailClient>ahmed@mail.com</e-commerce:emailClient>
+        <e-commerce:nomClient>Ahmed B</e-commerce:nomClient>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#C02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#C02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Client"/>
+        <e-commerce:Ecrit rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#A02"/>
+        <e-commerce:Effectue rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Pay02"/>
+        <e-commerce:Passe rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O02"/>
+        <e-commerce:emailClient>leila@mail.com</e-commerce:emailClient>
+        <e-commerce:nomClient>Leila K</e-commerce:nomClient>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cat01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cat01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Catégorie"/>
+        <e-commerce:Assortie rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P01"/>
+        <e-commerce:nom>Électronique</e-commerce:nom>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cat02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cat02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Catégorie"/>
+        <e-commerce:Assortie rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P02"/>
+        <e-commerce:nom>Téléphonie</e-commerce:nom>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cat03 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cat03">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Catégorie"/>
+        <e-commerce:Assortie rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P03"/>
+        <e-commerce:nom>Informatique</e-commerce:nom>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cat04 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cat04">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Catégorie"/>
+        <e-commerce:Assortie rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P04"/>
+        <e-commerce:Assortie rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P05"/>
+        <e-commerce:nom>Maison &amp; Décoration</e-commerce:nom>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cp01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cp01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Coupon"/>
+        <e-commerce:appliqueCouponA rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O01"/>
+        <e-commerce:code>WELCOME10</e-commerce:code>
+        <e-commerce:dateCoupon rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-12-31T12:03:00</e-commerce:dateCoupon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cp02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cp02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Coupon"/>
+        <e-commerce:appliqueCouponA rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O02"/>
+        <e-commerce:code>NOEL20</e-commerce:code>
+        <e-commerce:dateCoupon rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-12-25T13:30:04</e-commerce:dateCoupon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#E01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#E01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Entrepôt"/>
+        <e-commerce:Stocke rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S01"/>
+        <e-commerce:Stocke rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S02"/>
+        <e-commerce:adresseEntrepot>Alger, Oued Smar</e-commerce:adresseEntrepot>
+        <e-commerce:capacité rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">70</e-commerce:capacité>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#E02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#E02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Entrepôt"/>
+        <e-commerce:Stocke rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S02"/>
+        <e-commerce:adresseEntrepot>Oran, Es Senia</e-commerce:adresseEntrepot>
+        <e-commerce:capacité rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</e-commerce:capacité>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#E03 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#E03">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Entrepôt"/>
+        <e-commerce:Stocke rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S04"/>
+        <e-commerce:Stocke rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S05"/>
+        <e-commerce:adresseEntrepot>Constantine, Ali Mendjeli</e-commerce:adresseEntrepot>
+        <e-commerce:capacité rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</e-commerce:capacité>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#F01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#F01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fournisseur"/>
+        <e-commerce:fournit rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P01"/>
+        <e-commerce:fournit rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P03"/>
+        <e-commerce:emailFournisseur>hp.logitech@mail.com</e-commerce:emailFournisseur>
+        <e-commerce:nomFournisseur>HP &amp; Logitech</e-commerce:nomFournisseur>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#F02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#F02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fournisseur"/>
+        <e-commerce:fournit rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P02"/>
+        <e-commerce:emailFournisseur>mailto:apple@mail.com</e-commerce:emailFournisseur>
+        <e-commerce:nomFournisseur>Apple</e-commerce:nomFournisseur>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#F03 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#F03">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fournisseur"/>
+        <e-commerce:fournit rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P04"/>
+        <e-commerce:fournit rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P05"/>
+        <e-commerce:emailFournisseur>mailto:maisondes@mail.com</e-commerce:emailFournisseur>
+        <e-commerce:nomFournisseur>MaisonDesign</e-commerce:nomFournisseur>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fa01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fa01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Facture"/>
+        <e-commerce:EstGénéréePar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O01"/>
+        <e-commerce:dateFacture rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-12-10T12:30:02</e-commerce:dateFacture>
+        <e-commerce:numéro rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">01</e-commerce:numéro>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fa02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fa02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Facture"/>
+        <e-commerce:EstGénéréePar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O02"/>
+        <e-commerce:dateFacture rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-12-09T13:45:03</e-commerce:dateFacture>
+        <e-commerce:note rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">02</e-commerce:note>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#L01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#L01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#LivraisonExpress"/>
+        <e-commerce:Livre rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O01"/>
+        <e-commerce:dateLivraion rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-12-09T13:45:03</e-commerce:dateLivraion>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#L02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#L02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#LivraisonStandard"/>
+        <e-commerce:Livre rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O02"/>
+        <e-commerce:dateLivraion rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-13T13:45:03</e-commerce:dateLivraion>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+        <e-commerce:Contient rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P01"/>
+        <e-commerce:Contient rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P03"/>
+        <e-commerce:EstGéréePar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#SC01"/>
+        <e-commerce:EstPassé rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#C01"/>
+        <e-commerce:LivréPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#L01"/>
+        <e-commerce:estAppliquéParCoupon rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cp01"/>
+        <e-commerce:génère rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fa01"/>
+        <e-commerce:dateCommande rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-12-10T14:30:00</e-commerce:dateCommande>
+        <e-commerce:statut>En cours</e-commerce:statut>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+        <e-commerce:Contient rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P02"/>
+        <e-commerce:Contient rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P05"/>
+        <e-commerce:EstGéréePar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#SC02"/>
+        <e-commerce:EstPassé rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#C02"/>
+        <e-commerce:LivréPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#L02"/>
+        <e-commerce:estAppliquéParCoupon rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cp02"/>
+        <e-commerce:génère rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Fa02"/>
+        <e-commerce:dateCommande rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-12-09T14:30:00</e-commerce:dateCommande>
+        <e-commerce:statut>Livrée</e-commerce:statut>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <e-commerce:AppartientA rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cat01"/>
+        <e-commerce:EstConcernéPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#A01"/>
+        <e-commerce:EstDans rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O01"/>
+        <e-commerce:EstVenduPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#B01"/>
+        <e-commerce:FournitPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#F01"/>
+        <e-commerce:estAssociéÀ rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S01"/>
+        <e-commerce:estConcernéParRemise rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#R01"/>
+        <e-commerce:description>PC portable 15&quot; 8Go RAM</e-commerce:description>
+        <e-commerce:nomProduit>Laptop HP 15</e-commerce:nomProduit>
+        <e-commerce:prix rdf:datatype="http://www.w3.org/2001/XMLSchema#float">120000.0</e-commerce:prix>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <e-commerce:AppartientA rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cat02"/>
+        <e-commerce:EstDans rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O02"/>
+        <e-commerce:EstVenduPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#B02"/>
+        <e-commerce:FournitPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#F02"/>
+        <e-commerce:estAssociéÀ rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S02"/>
+        <e-commerce:description>Smartphone Apple</e-commerce:description>
+        <e-commerce:nomProduit>iPhone 14</e-commerce:nomProduit>
+        <e-commerce:prix rdf:datatype="http://www.w3.org/2001/XMLSchema#float">160000.0</e-commerce:prix>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P03 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P03">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <e-commerce:AppartientA rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cat03"/>
+        <e-commerce:EstDans rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O01"/>
+        <e-commerce:EstVenduPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#B01"/>
+        <e-commerce:FournitPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#F01"/>
+        <e-commerce:estAssociéÀ rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S01"/>
+        <e-commerce:description>Clavier mécanique RGB</e-commerce:description>
+        <e-commerce:nomProduit>Clavier Logitech</e-commerce:nomProduit>
+        <e-commerce:prix rdf:datatype="http://www.w3.org/2001/XMLSchema#float">15000.0</e-commerce:prix>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P04 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P04">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <e-commerce:AppartientA rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cat04"/>
+        <e-commerce:EstVenduPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#B03"/>
+        <e-commerce:FournitPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#F03"/>
+        <e-commerce:estAssociéÀ rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S04"/>
+        <e-commerce:description>Table salon bois massif</e-commerce:description>
+        <e-commerce:nomProduit>Table Bois</e-commerce:nomProduit>
+        <e-commerce:prix rdf:datatype="http://www.w3.org/2001/XMLSchema#float">30000.0</e-commerce:prix>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P05 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P05">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+        <e-commerce:AppartientA rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Cat04"/>
+        <e-commerce:EstConcernéPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#A02"/>
+        <e-commerce:EstDans rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O02"/>
+        <e-commerce:EstVenduPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#B03"/>
+        <e-commerce:FournitPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#F03"/>
+        <e-commerce:estAssociéÀ rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S05"/>
+        <e-commerce:estConcernéParRemise rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#r02"/>
+        <e-commerce:description>Lampe bureau LED</e-commerce:description>
+        <e-commerce:nomProduit>Lampe LED</e-commerce:nomProduit>
+        <e-commerce:prix rdf:datatype="http://www.w3.org/2001/XMLSchema#float">5000.0</e-commerce:prix>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Pay01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Pay01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#PaiementCarte"/>
+        <e-commerce:EsteffectuéPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#C01"/>
+        <e-commerce:datePaiement rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-12-10T13:45:03</e-commerce:datePaiement>
+        <e-commerce:montant rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1350.0</e-commerce:montant>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Pay02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Pay02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#PaiementMainAMain"/>
+        <e-commerce:EsteffectuéPar rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#C02"/>
+        <e-commerce:datePaiement rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-12-09T13:45:03</e-commerce:datePaiement>
+        <e-commerce:montant rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1650.0</e-commerce:montant>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#R01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#R01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Remise"/>
+        <e-commerce:appliqueRemiseA rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P01"/>
+        <e-commerce:pourcentage rdf:datatype="http://www.w3.org/2001/XMLSchema#float">10.0</e-commerce:pourcentage>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock"/>
+        <e-commerce:StockéDans rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#E01"/>
+        <e-commerce:associéÀ rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P01"/>
+        <e-commerce:associéÀ rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P03"/>
+        <e-commerce:quantité rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</e-commerce:quantité>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock"/>
+        <e-commerce:StockéDans rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#E02"/>
+        <e-commerce:associéÀ rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P02"/>
+        <e-commerce:quantité rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</e-commerce:quantité>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S03 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S03">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock"/>
+        <e-commerce:StockéDans rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#E01"/>
+        <e-commerce:quantité rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</e-commerce:quantité>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S04 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S04">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock"/>
+        <e-commerce:StockéDans rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#E03"/>
+        <e-commerce:associéÀ rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P04"/>
+        <e-commerce:quantité rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</e-commerce:quantité>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S05 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#S05">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock"/>
+        <e-commerce:StockéDans rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#E03"/>
+        <e-commerce:associéÀ rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P05"/>
+        <e-commerce:quantité rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</e-commerce:quantité>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#SC01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#SC01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#ServiceClient"/>
+        <e-commerce:Gère rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O01"/>
+        <e-commerce:emailServiceClient>supporttech@mail.com</e-commerce:emailServiceClient>
+        <e-commerce:nomServiceClient>SupportTech</e-commerce:nomServiceClient>
+        <e-commerce:téléphoneServiceCl>0555456789</e-commerce:téléphoneServiceCl>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#SC02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#SC02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#ServiceClient"/>
+        <e-commerce:Gère rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#O02"/>
+        <e-commerce:emailServiceClient>supportmaison@mail.com</e-commerce:emailServiceClient>
+        <e-commerce:nomServiceClient>SupportMaison</e-commerce:nomServiceClient>
+        <e-commerce:téléphoneServiceCl>0555567890</e-commerce:téléphoneServiceCl>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#r02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#r02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Remise"/>
+        <e-commerce:appliqueRemiseA rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#P05"/>
+        <e-commerce:pourcentage rdf:datatype="http://www.w3.org/2001/XMLSchema#float">20.0</e-commerce:pourcentage>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/p">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/b">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/s">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/q">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/c">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/f">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/l">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Un produit est vendable s’il :  est vendu par une boutique  est associé à un stock avec quantité &gt; 0</rdfs:comment>
+        <rdfs:label>Règles02</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/p"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Vend"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/b"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/p"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Boutique"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/b"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#associéÀ"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/s"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/p"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Stock"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/s"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                        <rdf:first>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#quantité"/>
+                                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/s"/>
+                                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/q"/>
+                                                            </rdf:Description>
+                                                        </rdf:first>
+                                                        <rdf:rest>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                                <rdf:first>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                                                                        <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+                                                                        <swrl:arguments>
+                                                                            <rdf:Description>
+                                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                <rdf:first rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/q"/>
+                                                                                <rdf:rest>
+                                                                                    <rdf:Description>
+                                                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+                                                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                                                    </rdf:Description>
+                                                                                </rdf:rest>
+                                                                            </rdf:Description>
+                                                                        </swrl:arguments>
+                                                                    </rdf:Description>
+                                                                </rdf:first>
+                                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                            </rdf:Description>
+                                                        </rdf:rest>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#ProduitVendable"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/p"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Une commande est valide si :  elle contient au moins un produit , elle a un paiement et  elle génère une facture</rdfs:comment>
+        <rdfs:label>Régle 03</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Contient"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/p"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Produit"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/p"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#génère"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/c"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/f"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Facture"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/f"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#CommandeValide"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Toute commande livrée par une livraison express est prioritaire.</rdfs:comment>
+        <rdfs:label>Règle01</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#Commande"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#LivréPar"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/l"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#LivraisonExpress"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/l"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce#CommandePrioritaire"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/micronet/ontologies/2025/11/e-commerce/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
